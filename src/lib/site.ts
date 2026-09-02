@@ -42,36 +42,6 @@ export const SITE = {
     "Houston Casualty Company",
     "AmTrust",
   ],
-  testimonials: [
-    {
-      name: "Derek Whitfield",
-      role: "Owner, Whitfield Gas Services",
-      location: "Houston, TX",
-      quote: "Got my full GL plus contractor pollution liability package in under 20 minutes. These guys know gas contractors — no explaining what we do.",
-      rating: 5,
-    },
-    {
-      name: "Susan Okafor",
-      role: "Owner, Okafor Pipeline Contractors",
-      location: "Pittsburgh, PA",
-      quote: "Third year with NG Insurance Online. They handle our WC, auto, and umbrella. Claims process was smooth when a crew member was injured on-site.",
-      rating: 5,
-    },
-    {
-      name: "Lenny Trujillo",
-      role: "Owner, Trujillo Natural Gas LLC",
-      location: "Denver, CO",
-      quote: "I needed bonds AND GL AND pollution liability all on the same renewal date. They made it happen. One contact, one renewal — love it.",
-      rating: 5,
-    },
-    {
-      name: "Amanda Kowalski",
-      role: "Owner, Lakefront Gas & Mechanical",
-      location: "Columbus, OH",
-      quote: "Our carrier non-renewed us after a small pollution claim. NG Insurance Online placed us with an E&S market the same week. Phenomenal service.",
-      rating: 5,
-    },
-  ],
 };
 
 export interface Service {
@@ -335,5 +305,4 @@ export const NAV_LINKS = [
 ];
 
 export const STATS = SITE.stats;
-export const TESTIMONIALS = SITE.testimonials;
 export const CREDENTIALS = SITE.credentials;
