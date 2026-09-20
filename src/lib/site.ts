@@ -2,7 +2,7 @@ export const SITE = {
   name: "NG Insurance Online",
   legalName: "Contractors Choice Agency, LLC",
   domain: "nginsuranceonline.com",
-  url: "https://www.nginsuranceonline.com",
+  url: "https://nginsuranceonline.com",
   phone: "(844) 967-5247",
   phoneHref: "tel:+18449675247",
   email: "info@nginsuranceonline.com",
